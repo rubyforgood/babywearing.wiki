@@ -1,3 +1,1 @@
-# Welcome to the 2019 Ruby for Good - Babywearing MVP Project!
-
-
+# Welcome to the Babywearing Lending Library Project!
